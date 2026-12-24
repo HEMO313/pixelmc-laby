@@ -11,29 +11,41 @@
     "primary": "#7F3400"
   },
   "gamemodes": {
+    "practice": {
+      "name": "Practice",
+      "color": "#3B82F6"
+    },
     "duels": {
       "name": "Duels",
-      "color": "#7F3400"
+      "color": "#FF8A33"
     },
     "smp": {
       "name": "SMP",
-      "color": "#7F3400"
+      "color": "#14B89A"
     },
     "boxpvp": {
       "name": "BoxPvP",
-      "color": "#7F3400"
+      "color": "#A855F7"
+    },
+    "lifesteal": {
+      "name": "LifeSteal",
+      "color": "#DC143C"
+    },
+    "survival": {
+      "name": "Survival",
+      "color": "#65B832"
     },
     "stealablock": {
       "name": "Steal A Block",
-      "color": "#7F3400"
+      "color": "#FFC107"
     },
     "bedwars": {
       "name": "BedWars",
-      "color": "#7F3400"
+      "color": "#FF609A"
     },
     "elytrabox": {
       "name": "ElytraBox",
-      "color": "#7F3400"
+      "color": "#45C8FF"
     }
   }
 }
